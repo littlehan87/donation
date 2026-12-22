@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22T15:00:00+09:00",
+  "source": "mixed",
+  "marquee": {
+    "emptyText": "키즈노트쏙을 편하게 쓰셨다면 따뜻한 응원 한마디 남겨 주세요",
+    "speedPxPerSec": 48,
+    "maxItems": 20
+  },
+  "items": [
+    {
+      "id": "fairy-20261222-001",
+      "provider": "fairy",
+      "nickname": "민준맘",
+      "message": "매주 앨범 정리 시간이 확 줄었어요. 감사합니다!",
+      "paidAt": "2026-12-22T10:15:00+09:00",
+      "visible": true
+    },
+    {
+      "id": "ctee-20261221-001",
+      "provider": "ctee",
+      "nickname": "익명",
+      "message": "광고 없는 무료 앱 오래 이어 주세요!",
+      "paidAt": "2026-12-21T21:40:00+09:00",
+      "visible": true
+    },
+    {
+      "id": "fairy-20261220-001",
+      "provider": "fairy",
+      "nickname": "서아아빠",
+      "message": "우리 아이 사진만 쏙 골라줘서 최고예요.",
+      "paidAt": "2026-12-20T18:05:00+09:00",
+      "visible": true
+    }
+  ]
+}
